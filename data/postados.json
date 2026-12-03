@@ -896,6 +896,39 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/dLVK5pGroKU"
+    },
+    {
+      "clip_id": "SassyCharmingCrabRaccAttack-EqOKbBLE7zcA_VsA",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/SassyCharmingCrabRaccAttack-EqOKbBLE7zcA_VsA",
+      "titulo": "F UBER?",
+      "views_twitch": 1215,
+      "quando": "2026-12-03T02:21:12+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/t5SNeypPgfU"
+    },
+    {
+      "clip_id": "DeterminedHonorableKoupreySaltBae-b4YCp0vQaphHmQjo",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/DeterminedHonorableKoupreySaltBae-b4YCp0vQaphHmQjo",
+      "titulo": "bisteca",
+      "views_twitch": 32,
+      "quando": "2026-12-03T02:23:08+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/qXK8_bDAKDE"
+    },
+    {
+      "clip_id": "SincereCuriousFlyTheThing-RWk9var8hfDCvnVq",
+      "streamer": "Gaules",
+      "url": "https://www.twitch.tv/gaules/clip/SincereCuriousFlyTheThing-RWk9var8hfDCvnVq",
+      "titulo": "Momento insano do Gaules no GTA 6",
+      "views_twitch": 22,
+      "quando": "2026-12-03T02:24:04+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/tqy79RpeSBc"
     }
   ]
 }
