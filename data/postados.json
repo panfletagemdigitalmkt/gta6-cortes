@@ -1094,6 +1094,39 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/-dHoAyh7Pyc"
+    },
+    {
+      "clip_id": "OddDeliciousGnatOhMyDog-sKY0CzAlP5MdMBqw",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/OddDeliciousGnatOhMyDog-sKY0CzAlP5MdMBqw",
+      "titulo": "ME LEVAAA",
+      "views_twitch": 149,
+      "quando": "2026-12-06T00:10:01+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/ABeT6_RC93k"
+    },
+    {
+      "clip_id": "BelovedFitOctopusCharlietheUnicorn-rrIHB_BuAiR5_WZM",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/BelovedFitOctopusCharlietheUnicorn-rrIHB_BuAiR5_WZM",
+      "titulo": "olhas esses gráficos",
+      "views_twitch": 69,
+      "quando": "2026-12-06T00:11:11+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/LJXytvo2J2s"
+    },
+    {
+      "clip_id": "ThankfulPiliableSnailMcaT-EyxV5VqmeueFG3Pn",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/ThankfulPiliableSnailMcaT-EyxV5VqmeueFG3Pn",
+      "titulo": "Errou por pouco",
+      "views_twitch": 59,
+      "quando": "2026-12-06T00:12:49+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/HQJGcmKc_Jc"
     }
   ]
 }
