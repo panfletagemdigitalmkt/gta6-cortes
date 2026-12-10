@@ -1303,6 +1303,39 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/oD2oPiTiwTY"
+    },
+    {
+      "clip_id": "KathishCovertKangarooAMPEnergy-4z9t9VMqJsflWrQF",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/KathishCovertKangarooAMPEnergy-4z9t9VMqJsflWrQF",
+      "titulo": "alan: o pior motorista do mundo",
+      "views_twitch": 49,
+      "quando": "2026-12-10T03:05:14+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/s7CC4bODphg"
+    },
+    {
+      "clip_id": "ElegantCaringTaroUncleNox-2fW_mQCC7Tsc76jt",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/ElegantCaringTaroUncleNox-2fW_mQCC7Tsc76jt",
+      "titulo": "veloz",
+      "views_twitch": 24,
+      "quando": "2026-12-10T03:06:51+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/WKSo7ECktvE"
+    },
+    {
+      "clip_id": "BrainyBoldAdminOhMyDog-Doe4hb1mevjz-xWT",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/BrainyBoldAdminOhMyDog-Doe4hb1mevjz-xWT",
+      "titulo": "Alan so tava brincando com o catioro",
+      "views_twitch": 21,
+      "quando": "2026-12-10T03:08:21+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/yKdnrNpMp-I"
     }
   ]
 }
