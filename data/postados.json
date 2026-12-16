@@ -1402,6 +1402,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/sTVxMnkGFCA"
+    },
+    {
+      "clip_id": "LightSpikyFinchWholeWheat-5_X3ddX3Je3jE0Zm",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/LightSpikyFinchWholeWheat-5_X3ddX3Je3jE0Zm",
+      "titulo": "a casa bisteca",
+      "views_twitch": 27,
+      "quando": "2026-12-16T08:37:37+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/iCtbdNiF3qY"
     }
   ]
 }
