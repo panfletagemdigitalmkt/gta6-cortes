@@ -1413,6 +1413,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/iCtbdNiF3qY"
+    },
+    {
+      "clip_id": "YummyTangibleBoarDuDudu-3xz7hsBIn0rWZJIw",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/YummyTangibleBoarDuDudu-3xz7hsBIn0rWZJIw",
+      "titulo": "Cariani",
+      "views_twitch": 20,
+      "quando": "2026-12-16T19:30:22+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/6Y3Vs7BRh60"
     }
   ]
 }
