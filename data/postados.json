@@ -1468,6 +1468,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/MMGRQ-8ZKwM"
+    },
+    {
+      "clip_id": "BraveSnappyEchidnaDeIlluminati-PnrHmSLxP-DMX4ld",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/BraveSnappyEchidnaDeIlluminati-PnrHmSLxP-DMX4ld",
+      "titulo": "Mendingo",
+      "views_twitch": 25,
+      "quando": "2026-12-19T00:32:41+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/UGfra5jKy2w"
     }
   ]
 }
