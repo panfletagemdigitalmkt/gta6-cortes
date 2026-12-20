@@ -1479,6 +1479,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/UGfra5jKy2w"
+    },
+    {
+      "clip_id": "MildNurturingLarkCorgiDerp-CdfQzIXS5RunMySU",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/MildNurturingLarkCorgiDerp-CdfQzIXS5RunMySU",
+      "titulo": "galinhada",
+      "views_twitch": 20,
+      "quando": "2026-12-20T12:20:06+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/9huI1Iox06U"
     }
   ]
 }
