@@ -1490,6 +1490,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/9huI1Iox06U"
+    },
+    {
+      "clip_id": "ThankfulWimpyGrouseCharlietheUnicorn-1Y2dPcUYy4AyiWVA",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/ThankfulWimpyGrouseCharlietheUnicorn-1Y2dPcUYy4AyiWVA",
+      "titulo": "logo um Lacoste",
+      "views_twitch": 20,
+      "quando": "2026-12-21T10:39:55+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/L2qM39oYAY0"
     }
   ]
 }
