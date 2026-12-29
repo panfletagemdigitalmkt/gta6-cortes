@@ -1545,6 +1545,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/OPNV8w454fg"
+    },
+    {
+      "clip_id": "SuaveArtisticAsparagusFutureMan--EBKZ8CEij5jQ1Vs",
+      "streamer": "Bisteconee",
+      "url": "https://www.twitch.tv/bisteconee/clip/SuaveArtisticAsparagusFutureMan--EBKZ8CEij5jQ1Vs",
+      "titulo": "Bistecone jogando gtaVI",
+      "views_twitch": 20,
+      "quando": "2026-12-29T23:43:42+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/MQft6PQhy-8"
     }
   ]
 }
