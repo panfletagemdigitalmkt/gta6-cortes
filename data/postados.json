@@ -1600,6 +1600,17 @@
       "simulado": false,
       "request_id": null,
       "youtube_url": "https://youtube.com/shorts/aH86I-u6IZk"
+    },
+    {
+      "clip_id": "SavageWiseMangoPRChase-3ivVVB-zYiEOdnre",
+      "streamer": "alanzoka",
+      "url": "https://www.twitch.tv/alanzoka/clip/SavageWiseMangoPRChase-3ivVVB-zYiEOdnre",
+      "titulo": "clipe",
+      "views_twitch": 23,
+      "quando": "2026-12-31T23:39:20+00:00",
+      "simulado": false,
+      "request_id": null,
+      "youtube_url": "https://youtube.com/shorts/9NjdGiBz8yo"
     }
   ]
 }
